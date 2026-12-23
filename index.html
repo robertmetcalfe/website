@@ -24,7 +24,7 @@
   <meta name="twitter:image" content="https://rmetcalfe.net/og-image.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: ; }
 
@@ -48,7 +48,7 @@
     .content-section { scroll-margin-top: 88px; }
 
     body {
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Source Serif 4', Georgia, serif;
       font-size: 15px;
       line-height: 1.7;
       color: var(--ink-soft);
@@ -72,7 +72,7 @@
     }
 
     .nav-name {
-      font-family: 'DM Serif Display', serif;
+      font-family: 'Source Serif 4', Georgia, serif;
       font-size: 1rem;
       color: var(--white);
       text-decoration: none;
@@ -167,7 +167,7 @@
     }
 
     .hero-name {
-      font-family: 'DM Serif Display', serif;
+      font-family: 'Source Serif 4', Georgia, serif;
       font-size: clamp(2.2rem, 5vw, 3.5rem);
       color: var(--white);
       line-height: 1.1;
@@ -379,7 +379,7 @@
     }
 
     .pub-title {
-      font-family: 'DM Serif Display', serif;
+      font-family: 'Source Serif 4', Georgia, serif;
       font-size: 0.97rem;
       color: var(--ink);
       line-height: 1.4;
@@ -528,7 +528,7 @@
   </button>
   <ul class="nav-links" id="nav-links">
     <li><a href="#publications">Publications</a></li>
-    <li><a href="#working-papers">Working Papers</a></li>
+    <li><a href="#working-papers">Working papers</a></li>
     <li><a href="#teaching">Teaching</a></li>
     <li><a href="#phd-students">Students</a></li>
     <li><a href="#bio">Bio</a></li>
@@ -546,15 +546,13 @@
     <div class="hero-text">
       <h1 class="hero-name">Robert D. Metcalfe</h1>
       <p class="hero-title">Professor of International and Public Affairs</p>
-      <p class="hero-institution">SIPA Professorship of Energy Policy &nbsp;·&nbsp; Columbia University</p>
+      <p class="hero-institution">SIPA Professorship of Energy Policy, Columbia University</p>
 
       <div class="hero-chips">
-        <a class="hero-chip" href="https://rmetcalfe.net/MetcalfeCV.pdf" target="_blank">
-          ↓ Curriculum Vitae
-        </a>
+        <a class="hero-chip" href="https://rmetcalfe.net/MetcalfeCV.pdf" target="_blank">CV</a>
         <a class="hero-chip" href="https://scholar.google.com/citations?user=s3JP-0oAAAAJ&hl=en" target="_blank">Google Scholar</a>
         <a class="hero-chip" href="https://ideas.repec.org/e/pme196.html" target="_blank">RePEc</a>
-        <a class="hero-chip" href="https://twitter.com/RDMetcalfe" target="_blank">Twitter / X</a>
+        <a class="hero-chip" href="https://twitter.com/RDMetcalfe" target="_blank">X</a>
         <a class="hero-chip" href="https://www.linkedin.com/in/rob-metcalfe/" target="_blank">LinkedIn</a>
         <a class="hero-chip" href="https://bsky.app/profile/rmetcalfe.bsky.social" target="_blank">Bluesky</a>
         <a class="hero-chip" href="mailto:robert.metcalfe@columbia.edu">Email</a>
@@ -570,7 +568,7 @@
   <!-- SIDEBAR -->
   <aside class="sidebar">
     <div class="sidebar-section">
-      <p class="sidebar-heading">Editorial Roles</p>
+      <p class="sidebar-heading">Editorial roles</p>
       <ul class="affil-list">
         <li>
           Co-Editor
@@ -752,57 +750,113 @@
       }
       .pub-copy-btn:hover { border-color: var(--blue); color: var(--blue); }
       .pub-copy-btn.copied { border-color: #16a34a; color: #16a34a; background: #f0fdf4; }
-      /* ── CLEAN LAYOUT ── */
-      /* Papers as a quiet list instead of boxed cards */
-      .pub-card {
-        background: none; border: none; border-radius: 0;
-        border-bottom: 1px solid var(--rule);
-        padding: 0.75rem 0; margin: 0;
-        box-shadow: none; transform: none;
+      /* ── SCHOLARLY ── */
+      :root {
+        --paper: #ffffff; --ink: #1f1f1f; --ink-soft: #333333; --ink-muted: #626262;
+        --rule: #dedede; --navy: #1f3d7a;
+        --cream: var(--paper); --blue: var(--navy); --gold: var(--navy); --white: #ffffff;
       }
-      .pub-card:hover { box-shadow: none; transform: none; }
-      .pub-card > :last-child { margin-bottom: 0; }
-      .section-label + .pub-card,
-      .topic-filter-bar ~ .section-label + .pub-card { padding-top: 0.4rem; }
-      .pub-card-top { margin-bottom: 0.15rem; align-items: baseline; }
-      .pub-venue-badge {
-        background: none; padding: 0; border-radius: 0;
-        font-size: 0.68rem; letter-spacing: 0.08em; color: var(--blue);
-      }
-      .pub-status-pill {
-        display: block; background: none; border: none; padding: 0; border-radius: 0;
-        font-size: 0.68rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-        color: #9a6b12; margin-bottom: 0.15rem;
-      }
-      .pub-title { font-size: 1.02rem; line-height: 1.35; margin-bottom: 0.15rem; }
-      .pub-title:hover { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-      span.pub-title:hover { text-decoration: none; }
-      .pub-authors { margin-bottom: 0.2rem; }
-      .pub-links { gap: 0; margin-top: 0; }
-      .pub-link {
-        background: none; border: none; padding: 0; border-radius: 0;
-        font-size: 0.78rem; font-weight: 500; color: var(--ink-soft);
-      }
-      .pub-link + .pub-link::before { content: '·'; color: var(--ink-muted); margin: 0 0.55rem; }
-      .pub-link:hover { background: none; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
-      /* Links and the abstract toggle share one line */
-      .pub-links { display: inline-flex; align-items: center; vertical-align: middle; line-height: 1.4; }
-      .pub-card--expandable .pub-expand-trigger { margin-top: 0; font-size: 0.76rem; color: var(--ink-muted); vertical-align: middle; line-height: 1.4; }
-      .pub-links + .pub-expand-trigger { margin-left: 1.1rem; }
-      .pub-card--expandable .pub-expand-trigger:hover { color: var(--ink); }
+      body { font-family: 'Source Serif 4', Georgia, serif; font-size: 17px; line-height: 1.55;
+             color: var(--ink-soft); background: var(--paper); font-optical-sizing: auto; }
+      a { color: var(--navy); }
+      #progress-bar { height: 2px; background: var(--navy); }
 
-      @media (max-width: 640px) {
-        .pub-links { gap: 0.3rem 1rem; }
-        .pub-link + .pub-link::before { content: none; }
-        .pub-links + .pub-expand-trigger { display: flex; margin-left: 0; margin-top: 0.3rem; }
-      }
+      /* Navigation: white bar, hairline below */
+      nav { background: rgba(255,255,255,.97); border-bottom: 1px solid var(--rule); box-shadow: none; backdrop-filter: none; }
+      .nav-name { color: var(--ink); font-weight: 600; letter-spacing: 0; }
+      .nav-links a { color: var(--ink-muted); text-transform: none; letter-spacing: 0; font-size: 0.95rem; font-weight: 400; }
+      .nav-links a:hover, .nav-links a.nav-active { color: var(--ink); }
+      .nav-hamburger span { background: var(--ink); }
 
-      /* Sidebar lists flush with their headings */
+      /* Header: the one bold moment, the name set large */
+      .hero { background: var(--paper); background-image: none; border-bottom: 1px solid var(--ink);
+              padding: calc(56px + 3.5rem) clamp(1.5rem, 5vw, 4rem) 2.75rem; }
+      .hero-inner { gap: 2.75rem; align-items: end; max-width: calc(var(--max-w) - 2 * clamp(1.5rem, 5vw, 4rem)); }
+      .hero-photo { width: 168px; height: 224px; border-radius: 0; box-shadow: none; }
+      .hero-photo-wrap::before { display: none; }
+      .hero-name { color: var(--ink); font-weight: 600; font-size: clamp(2.6rem, 6.4vw, 4.6rem);
+                   line-height: 1.0; letter-spacing: -0.02em; margin-bottom: 0.9rem; }
+      .hero-title, .hero-institution { color: var(--ink-soft); font-size: 1.15rem; }
+      .hero-institution { margin-bottom: 1.25rem; }
+      .hero-chips { gap: 0.25rem 1.4rem; margin-bottom: 0; }
+      .hero-chip { padding: 0; border: none; border-radius: 0; background: none; color: var(--navy);
+                   font-size: 1rem; font-weight: 400; text-decoration: underline; text-decoration-thickness: 1px;
+                   text-underline-offset: 3px; text-decoration-color: rgba(31,61,122,.35); transition: none; }
+      .hero-chip:hover { background: none; color: var(--navy); text-decoration-color: var(--navy); }
+
+      /* Section headings: sentence case, a rule above, no eyebrows */
+      .section-label { font-size: 1.55rem; font-weight: 600; letter-spacing: -0.01em; text-transform: none;
+                       color: var(--ink); display: block; border-top: 1px solid var(--ink);
+                       padding-top: 0.6rem; margin-bottom: 0.4rem; }
+      .section-label::after { display: none; }
+      .content-section { margin-bottom: 3rem; }
+
+      /* Sidebar */
+      .sidebar-heading { font-size: 1.05rem; font-weight: 600; letter-spacing: 0; text-transform: none;
+                         color: var(--ink); border-bottom: none; border-top: 1px solid var(--ink);
+                         padding: 0.45rem 0 0; margin-bottom: 0.4rem; }
+      .affil-list li { font-size: 0.95rem; color: var(--ink); border-bottom: none; padding: 0.3rem 0; }
+      .affil-list .role { font-size: 0.88rem; font-style: italic; color: var(--ink-muted); opacity: 1; }
+
+      /* Topic filter as plain text */
+      .topic-filter-bar { gap: 0.2rem 1.25rem; border-bottom: none; padding-bottom: 0; margin-bottom: 2rem; }
+      .topic-btn { background: none; border: none; border-radius: 0; padding: 0; font-family: inherit;
+                   font-size: 0.95rem; color: var(--ink-muted); }
+      .topic-btn:hover { color: var(--ink); border: none; }
+      .topic-btn.active { background: none; color: var(--ink); font-weight: 600;
+                          text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+      .topic-count { font-size: 0.85rem; opacity: 1; color: var(--ink-muted); font-weight: 400; }
+
+      /* Papers read as citations: title, authors, journal in italics */
+      .pub-card, .pub-card:hover { background: none; border: none; border-radius: 0; box-shadow: none; transform: none; margin: 0; }
+      .pub-venue-badge, .pub-status-pill, .pub-link, .pub-link:hover { background: none; border: none; border-radius: 0; padding: 0; }
+      .pub-status-pill { display: block; }
       .affil-list { padding-left: 0; }
+      .pub-card { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 1.1rem;
+                  padding: 0.85rem 0; border-bottom: 1px solid var(--rule); }
+      .pub-card > * { flex: 0 0 100%; }
+      .pub-title { order: 1; font-size: 1.08rem; font-weight: 600; color: var(--ink); line-height: 1.32; margin: 0 0 0.12rem; }
+      .pub-title:hover { color: var(--navy); text-decoration: underline; text-decoration-thickness: 1px; }
+      span.pub-title:hover { color: var(--ink); text-decoration: none; }
+      .pub-authors { order: 2; font-size: 0.97rem; color: var(--ink-soft); margin: 0; }
+      .pub-card-top { order: 3; display: block; margin: 0; font-size: 0.97rem; color: var(--ink-soft); }
+      .pub-venue-badge { font-style: italic; text-transform: none; letter-spacing: 0; font-size: inherit;
+                         font-weight: 400; color: var(--ink-soft); }
+      .pub-venue-badge::after { content: ', '; font-style: normal; }
+      .pub-year { font-size: inherit; color: var(--ink-soft); }
+      .pub-status-pill { order: 3; text-transform: none; letter-spacing: 0; font-size: 0.97rem; font-weight: 400;
+                         color: var(--ink-soft); margin: 0; }
+      .pub-links { order: 4; flex: 0 0 auto; display: inline-flex; gap: 0 1.1rem; margin-top: 0.3rem; }
+      .pub-link { font-size: 0.92rem; font-weight: 400; color: var(--navy); text-decoration: underline;
+                  text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: rgba(31,61,122,.35); }
+      .pub-link + .pub-link::before { content: none; }
+      .pub-link:hover { color: var(--navy); text-decoration-color: var(--navy); }
+      .pub-card--expandable .pub-expand-trigger { order: 5; flex: 0 0 auto; margin: 0.3rem 0 0; font-family: inherit;
+                         font-size: 0.92rem; color: var(--ink-muted); }
+      .pub-links + .pub-expand-trigger { margin-left: 0; }
+      .pub-expand-body { order: 6; }
+      .pub-expand-label { text-transform: none; letter-spacing: 0; font-size: 0.95rem; font-weight: 600; color: var(--ink); }
+      .pub-abstract-text { font-size: 0.97rem; line-height: 1.6; max-width: 70ch; }
+      .pub-bibtex { background: #f6f6f6; border-radius: 0; }
+      .pub-copy-btn { border-radius: 0; font-family: inherit; }
+      @media (max-width: 640px) {
+        .pub-links { flex: 0 0 100%; flex-wrap: wrap; }
+        .pub-card--expandable .pub-expand-trigger { flex: 0 0 100%; }
+        .hero-photo { width: 120px; height: 160px; }
+      }
 
-      /* Student names: same ink as the text, quiet underline */
-      #phd-students a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); transition: border-color .15s; }
-      #phd-students a:hover { border-color: var(--ink); }
+      footer { background: var(--paper); color: var(--ink-muted); border-top: 1px solid var(--rule); font-size: 0.92rem; }
+      footer a, footer a:hover { color: var(--navy); }
+
+      /* Students and teaching */
+      #phd-students div[style*="text-transform:uppercase"] { text-transform: none !important; letter-spacing: 0 !important;
+             font-size: 1.05rem !important; font-weight: 600 !important; color: var(--ink) !important; }
+      #phd-students a { color: var(--navy); border-bottom: none; text-decoration: underline;
+                        text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: rgba(31,61,122,.35); }
+      #phd-students span[style*="0.92rem"] { font-size: 1rem !important; font-weight: 400 !important; }
+      #phd-students span[style*="0.82rem"], #phd-students div[style*="0.82rem"] { font-size: 0.92rem !important; }
+      #teaching .pub-card { display: flex !important; flex-wrap: nowrap; }
+      #teaching .pub-card > * { flex: initial; }
     </style>
 
     <div class="topic-filter-bar" id="topic-filters">
@@ -835,13 +889,13 @@
 
     <!-- Publications -->
     <div class="content-section" id="publications">
-      <p class="section-label section-heading-wrap">Selected Publications</p>
+      <p class="section-label section-heading-wrap">Publications</p>
       <div class="pub-grid">
 
         <div class="pub-card pub-card--expandable" data-cat="management">
           <div class="pub-card-top">
             <span class="pub-venue-badge">J. Political Economy</span>
-            <span class="pub-year">Forthcoming</span>
+            <span class="pub-year">forthcoming</span>
           </div>
           <a class="pub-title" href="https://rmetcalfe.net/MetcalfeSollacySyverson_ManagementProductivityRetail.pdf" target="_blank">Management and Productivity in Retail</a>
           <p class="pub-authors">Metcalfe, R., Sollaci, A., Syverson, C.</p>
@@ -868,7 +922,7 @@
         <div class="pub-card pub-card--expandable" data-cat="energy">
           <div class="pub-card-top">
             <span class="pub-venue-badge">AEJ: Economic Policy</span>
-            <span class="pub-year">Forthcoming</span>
+            <span class="pub-year">forthcoming</span>
           </div>
           <a class="pub-title" href="https://rmetcalfe.net/BernardHackettMetcalfeSchein_DecarbonizingHeat.pdf" target="_blank">Decarbonizing Heat: The Impact of Heat Pumps and a Time-of-Use Heat Pump Tariff on Energy Demand</a>
           <p class="pub-authors">Bernard, L., Hackett, A., Metcalfe, R., Schein, A.</p>
@@ -898,7 +952,7 @@
         <div class="pub-card pub-card--expandable" data-cat="public tech">
           <div class="pub-card-top">
             <span class="pub-venue-badge">AEJ: Economic Policy</span>
-            <span class="pub-year">Forthcoming</span>
+            <span class="pub-year">forthcoming</span>
           </div>
           <a class="pub-title" href="https://rmetcalfe.net/GoldszmidtListMetcalfeMuirSmithWang_ValueOfWaitingTime.pdf" target="_blank">The Value of Waiting Time in the United States: Estimates from Nationwide Natural Field Experiments</a>
           <p class="pub-authors">Goldszmidt, A., List, J., Metcalfe, R., Muir, I., Smith, K., Wang, J.</p>
@@ -925,7 +979,7 @@
         <div class="pub-card pub-card--expandable" data-cat="public behavioral">
           <div class="pub-card-top">
             <span class="pub-venue-badge">Accounting, Organizations and Society</span>
-            <span class="pub-year">Forthcoming</span>
+            <span class="pub-year">forthcoming</span>
           </div>
           <a class="pub-title" href="https://rmetcalfe.net/FloydHallsworthListMetcalfeRotaruVlaev_EnforcementAmbiguityTaxCompliance.pdf" target="_blank">How Resolving Enforcement Ambiguity Reduces Tax Compliance</a>
           <p class="pub-authors">Floyd, E., Hallsworth, M., List, J., Metcalfe, R., Rotaru, K., Vlaev, I.</p>
@@ -952,7 +1006,7 @@
         <div class="pub-card pub-card--expandable" data-cat="energy">
           <div class="pub-card-top">
             <span class="pub-venue-badge">American Economic Review</span>
-            <span class="pub-year">2026 · Lead Article</span>
+            <span class="pub-year">2026, lead article</span>
           </div>
           <a class="pub-title" href="https://www.aeaweb.org/articles?id=10.1257/aer.20250166" target="_blank">A Welfare Analysis of Policies Impacting Climate Change</a>
           <p class="pub-authors">Hahn, R., Hendren, N., Metcalfe, R., Sprung-Keyser, B.</p>
@@ -1255,7 +1309,7 @@
         <div class="pub-card pub-card--expandable" data-cat="management energy">
           <div class="pub-card-top">
             <span class="pub-venue-badge">J. Political Economy</span>
-            <span class="pub-year">2020 · Lead Article</span>
+            <span class="pub-year">2020, lead article</span>
           </div>
           <a class="pub-title" href="https://www.journals.uchicago.edu/doi/abs/10.1086/705375" target="_blank">The Impact of Management Practices on Employee Productivity: A Field Experiment with Airline Captains</a>
           <p class="pub-authors">Gosnell, G., List, J., Metcalfe, R.</p>
@@ -1446,11 +1500,11 @@
 
     <!-- Working Papers -->
     <div class="content-section" id="working-papers">
-      <p class="section-label section-heading-wrap">Working Papers</p>
+      <p class="section-label section-heading-wrap">Working papers</p>
       <div class="pub-grid">
 
         <div class="pub-card pub-card--expandable" data-cat="energy tech">
-          <span class="pub-status-pill">R&amp;R · American Economic Review</span>
+          <span class="pub-status-pill">Revise and resubmit, <em>American Economic Review</em></span>
           <a class="pub-title" href="https://rmetcalfe.net/FairweatherKahnMetcalfeSandovalOlascoaga_ExpectingClimateChange.pdf" target="_blank">Expecting Climate Change: A Nationwide Field Experiment in the Housing Market</a>
           <p class="pub-authors">Fairweather, D., Kahn, M., Metcalfe, R., Sandoval-Olascoaga, S.</p>
           <button class="pub-expand-trigger" type="button" onclick="toggleCard(this)" aria-expanded="false"><svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M1.5 3.5l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Abstract &amp; Citation</button>
@@ -1473,7 +1527,7 @@
         </div>
 
         <div class="pub-card pub-card--expandable" data-cat="tech energy">
-          <span class="pub-status-pill">Conditionally Accepted · AEJ: Economic Policy</span>
+          <span class="pub-status-pill">Conditionally accepted, <em>AEJ: Economic Policy</em></span>
           <a class="pub-title" href="https://rmetcalfe.net/BrandonClappListMetcalfePrice_SmartThermostats.pdf" target="_blank">The Human Perils of Scaling Smart Thermostats: Evidence from Field Experiments</a>
           <p class="pub-authors">Brandon, A., Clapp, C., List, J., Metcalfe, R., Price, M.</p>
           <button class="pub-expand-trigger" type="button" onclick="toggleCard(this)" aria-expanded="false"><svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M1.5 3.5l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Abstract &amp; Citation</button>
@@ -1496,7 +1550,7 @@
         </div>
 
         <div class="pub-card pub-card--expandable" data-cat="energy">
-          <span class="pub-status-pill">R&amp;R · AEJ: Economic Policy</span>
+          <span class="pub-status-pill">Revise and resubmit, <em>AEJ: Economic Policy</em></span>
           <a class="pub-title" href="https://rmetcalfe.net/MetcalfeRoth_MakingTheInvisibleVisible.pdf" target="_blank">Making the Invisible Visible: The Impact of Revealing Indoor Air Pollution on Behavior and Welfare</a>
           <p class="pub-authors">Metcalfe, R., Roth, S.</p>
           <button class="pub-expand-trigger" type="button" onclick="toggleCard(this)" aria-expanded="false"><svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M1.5 3.5l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Abstract &amp; Citation</button>
@@ -1519,7 +1573,7 @@
         </div>
 
         <div class="pub-card" data-cat="energy">
-          <span class="pub-status-pill">R&amp;R · J. Environmental Economics and Management</span>
+          <span class="pub-status-pill">Revise and resubmit, <em>J. Environmental Economics and Management</em></span>
           <span class="pub-title">Smart Meters: Do Their Prices Matter to Their Adoption and Do They Save Energy?</span>
           <p class="pub-authors">List, J., Metcalfe, R., Price, M.</p>
         </div>
@@ -1687,7 +1741,7 @@
 
     <!-- Work in Progress -->
     <div class="content-section" id="progress">
-      <p class="section-label section-heading-wrap">Work in Progress</p>
+      <p class="section-label section-heading-wrap">Work in progress</p>
       <div class="pub-grid">
 
 
@@ -1724,14 +1778,14 @@
       <p class="section-label">Teaching</p>
       <div class="pub-card" style="display:flex; align-items:center; justify-content:space-between; gap:1rem;">
         <div>
-          <div style="font-family:'DM Serif Display',serif; font-size:0.97rem; color:var(--ink); margin-bottom:0.25rem;">The Economics of Energy</div>
+          <div style="font-family:'Source Serif 4', Georgia, serif; font-size:0.97rem; color:var(--ink); margin-bottom:0.25rem;">The Economics of Energy</div>
           <div style="font-size:0.82rem; color:var(--ink-muted);">Masters level · Columbia University, SIPA</div>
         </div>
         <a class="pub-link" href="https://robertmetcalfe.github.io/website/EnergyEconSyllabus" target="_blank" style="flex-shrink:0;">Syllabus</a>
       </div>
       <div class="pub-card" style="display:flex; align-items:center; justify-content:space-between; gap:1rem;">
         <div>
-          <div style="font-family:'DM Serif Display',serif; font-size:0.97rem; color:var(--ink); margin-bottom:0.25rem;">Experimental Economics</div>
+          <div style="font-family:'Source Serif 4', Georgia, serif; font-size:0.97rem; color:var(--ink); margin-bottom:0.25rem;">Experimental Economics</div>
           <div style="font-size:0.82rem; color:var(--ink-muted);">PhD level · Columbia University, Economics &amp; SIPA</div>
         </div>
         <a class="pub-link" href="https://robertmetcalfe.github.io/website/ExperimentalEconSyllabus.pdf" target="_blank" style="flex-shrink:0;">Syllabus</a>
@@ -1945,7 +1999,7 @@
 
 <!-- FOOTER -->
 <footer>
-  <p>Robert D. Metcalfe &nbsp;·&nbsp; Columbia University &nbsp;·&nbsp; <a href="mailto:robert.metcalfe@columbia.edu">robert.metcalfe@columbia.edu</a></p>
+  <p>Robert D. Metcalfe, Columbia University. <a href="mailto:robert.metcalfe@columbia.edu">robert.metcalfe@columbia.edu</a></p>
 </footer>
 
 </body>
